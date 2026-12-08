@@ -1,8 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=120&section=header" width="100%" alt="Header Wave"/>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=0077B5&center=true&vCenter=true&width=750&height=80&lines=Hey%2C+I%27m+Akib!+%F0%9F%91%8B;Welcome+to+my+GitHub!+%F0%9F%9A%80;MERN+Stack+Developer;DSA+Enthusiast+%F0%9F%A7%A0;Building+Ideas+into+Reality!" alt="Typing SVG"/>
 </a>
@@ -125,9 +123,5 @@
 
 <h3>☕ Built with caffeine, curiosity &amp; countless lines of code.</h3>
 <b>Thanks for visiting! Keep coding and keep creating! 🚀</b>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=100&section=footer" width="100%" alt="Footer Wave"/>
 
 </div>
