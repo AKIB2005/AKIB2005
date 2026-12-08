@@ -3,10 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=120&section=header" width="100%" alt="Header Wave"/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="150" alt="Coding Animation"/>
-
-<br/>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=0077B5&center=true&vCenter=true&width=750&height=80&lines=Hey%2C+I%27m+Akib!+%F0%9F%91%8B;Welcome+to+my+GitHub!+%F0%9F%9A%80;MERN+Stack+Developer;DSA+Enthusiast+%F0%9F%A7%A0;Building+Ideas+into+Reality!" alt="Typing SVG"/>
 </a>
@@ -36,6 +32,7 @@
   <tr>
     <td>🧑‍💻 <b>Who am I?</b></td>
     <td>Student · MERN Stack Developer · DSA Enthusiast</td>
+    <td rowspan="5"><img src="assets/coding-cat.gif" width="240" alt="Cat typing on a laptop"/></td>
   </tr>
   <tr>
     <td>📍 <b>Location</b></td>
