@@ -87,7 +87,7 @@
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=AKIB2005&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=AKIB2005&theme=tokyonight&hide_border=true&background=0D1117&ring=FF4545&fire=FF4545&currStreakNum=FF4545&sideNums=FF4545&currStreakLabel=FF6666&sideLabels=FF6666&dates=8B949E" alt="GitHub Streak"/>
 
 </div>
 
