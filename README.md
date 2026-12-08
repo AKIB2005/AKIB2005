@@ -71,6 +71,10 @@
 
 </div>
 
+<div align="center">
+  <img src="assets/technical-expertise.svg" width="100%" alt="Technical expertise: MERN stack, data structures and algorithms; React, Node.js, Express and MongoDB"/>
+</div>
+
 ---
 
 ## 📊 GitHub Analytics
