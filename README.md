@@ -87,13 +87,13 @@ const akib = {
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=github_dark&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=A3A3A3&border_color=303030&chart_color=E5E5E5" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=github_dark&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=A3A3A3&border_color=303030&chart_color=26A641" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+## Contribution Dynamics
 
 <div align="center">
 
