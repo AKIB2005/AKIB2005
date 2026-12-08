@@ -1,9 +1,0 @@
-{
-  "dependencies": {
-    "readme-aura": "1.0.20"
-  },
-  "overrides": {
-    "satori": "0.33.5",
-    "fflate": "0.7.5"
-  }
-}

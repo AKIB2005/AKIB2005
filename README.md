@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=0077B5&center=true&vCenter=true&width=750&height=80&lines=Hey%2C+I%27m+Akib!+%F0%9F%91%8B;Welcome+to+my+GitHub!+%F0%9F%9A%80;MERN+Stack+Developer;DSA+Enthusiast+%F0%9F%A7%A0;Building+Ideas+into+Reality!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&height=80&lines=Hey%2C+I%27m+Akib!+%F0%9F%91%8B;Welcome+to+my+GitHub!+%F0%9F%9A%80;MERN+Stack+Developer;DSA+Enthusiast+%F0%9F%A7%A0;Building+Ideas+into+Reality!" alt="Typing SVG"/>
 </a>
 
 <h3>💻 Developer &nbsp;|&nbsp; 🚀 Learner &nbsp;|&nbsp; 🧠 Problem Solver</h3>
@@ -71,22 +71,18 @@
 
 </div>
 
-<div align="center">
-  <img src="assets/technical-expertise.svg" width="100%" alt="Technical expertise: MERN stack, data structures and algorithms; React, Node.js, Express and MongoDB"/>
-</div>
-
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=AKIB2005&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AKIB2005&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.shion.dev/api?username=AKIB2005&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=A3A3A3&border_color=303030&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AKIB2005&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&border_color=303030&layout=compact" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=AKIB2005&theme=tokyonight&hide_border=true&background=0D1117&ring=FF4545&fire=FF4545&currStreakNum=FF4545&sideNums=FF4545&currStreakLabel=FF6666&sideLabels=FF6666&dates=8B949E" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=AKIB2005&background=111111&border=303030&stroke=303030&ring=E5E5E5&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=A3A3A3" alt="GitHub Streak"/>
 
 </div>
 
@@ -96,7 +92,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=github_dark" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=github_dark&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=A3A3A3&border_color=303030&chart_color=E5E5E5" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
