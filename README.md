@@ -26,29 +26,24 @@
 
 ## 🚀 About Me
 
-<table align="center">
-  <tr>
-    <td>🧑‍💻 <b>Who am I?</b></td>
-    <td>Student · MERN Stack Developer · DSA Enthusiast</td>
-    <td rowspan="5"><img src="assets/coding-cat.gif" width="240" alt="Cat typing on a laptop"/></td>
-  </tr>
-  <tr>
-    <td>📍 <b>Location</b></td>
-    <td>Maharashtra, India 🇮🇳</td>
-  </tr>
-  <tr>
-    <td>🔥 <b>Currently Exploring</b></td>
-    <td>MERN Stack ⚡ · Data Structures &amp; Algorithms 🧠</td>
-  </tr>
-  <tr>
-    <td>🎯 <b>My Goal</b></td>
-    <td>Building impactful projects and solving real-world problems 💡</td>
-  </tr>
-  <tr>
-    <td>🤝 <b>Open To</b></td>
-    <td>Collaborations · Internships · Open Source Contributions</td>
-  </tr>
-</table>
+<img align="right" src="assets/coding-cat.gif" width="240" alt="Cat typing on a laptop"/>
+
+```javascript
+const akib = {
+  role: "Computer Science Undergraduate",
+  interests: [
+    "Software Development",
+    "Artificial Intelligence",
+    "Open Source",
+    "Data Structures & Algorithms"
+  ],
+  currently: "Building meaningful software",
+  openTo: ["Internships", "Collaborations"],
+  mindset: "Learn. Build. Contribute."
+};
+```
+
+<br clear="both"/>
 
 ---
 
