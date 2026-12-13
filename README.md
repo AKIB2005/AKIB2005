@@ -1,12 +1,13 @@
+
 <div align="center">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&height=80&lines=Hey%2C+I%27m+Akib!+%F0%9F%91%8B;Welcome+to+my+GitHub!+%F0%9F%9A%80;MERN+Stack+Developer;DSA+Enthusiast+%F0%9F%A7%A0;Building+Ideas+into+Reality!" alt="Typing SVG"/>
 </a>
 
-<h3>💻 Developer &nbsp;|&nbsp; 🚀 Learner &nbsp;|&nbsp; 🧠 Problem Solver</h3>
+<h3>💻 Software Developer &nbsp;|&nbsp; 🌐 Open Source Contributor &nbsp;|&nbsp; 🧠 Problem Solver</h3>
 
-<i>"I don't have bugs, I have unscheduled features." 🐛</i>
+<i>"Turning ideas into meaningful software, one commit at a time."</i>
 
 <br/><br/>
 
