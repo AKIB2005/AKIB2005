@@ -30,14 +30,14 @@
 
 ```javascript
 const akib = {
-  role: "Computer Science Undergraduate",
+  role: "Computer Science and Engineering Undergraduate",
   interests: [
     "Software Development",
     "Artificial Intelligence",
     "Open Source",
     "Data Structures & Algorithms"
   ],
-  currently: "Building meaningful software",
+  currently: "Building software and contributing to open source",
   openTo: ["Internships", "Collaborations"],
   mindset: "Learn. Build. Contribute."
 };
@@ -47,21 +47,33 @@ const akib = {
 
 ---
 
+## 🌐 Open Source Journey
+
+Actively participating in open-source programs and developer communities:
+
+- Kharagpur Winter of Code (KWoC)
+- NSOC
+- OpenCode'26 — IIIT Allahabad
+
+Learning through collaboration, contributing to real-world projects, and building better software.
+
+---
+
 ## 💻 Tech Stack &amp; Tools
 
 <div align="center">
 
-<b>🚀 Programming Languages</b><br/><br/>
+<b>🚀 Languages &amp; Web Technologies</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,c,cpp&perline=8" alt="Programming Languages"/>
 
 <br/><br/>
 
-<b>⚡ Frameworks &amp; Databases</b><br/><br/>
+<b>⚡ Frameworks, Libraries &amp; Databases</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4" alt="Frameworks and Databases"/>
 
 <br/><br/>
 
-<b>🛠️ Developer Tools</b><br/><br/>
+<b>🛠️ Development &amp; Deployment Tools</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4" alt="Developer Tools"/>
 
 </div>
