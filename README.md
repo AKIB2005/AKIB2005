@@ -55,17 +55,29 @@ const akib = {
 <div align="center">
 
 <b>🚀 Programming Languages</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,c,cpp&perline=8" alt="Programming Languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,java,python,c,cpp&perline=8&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,java,python,c,cpp&perline=8&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python,c,cpp&perline=8&theme=light" alt="Programming Languages"/>
+</picture>
 
 <br/><br/>
 
 <b>⚡ Frameworks &amp; Databases</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4" alt="Frameworks and Databases"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4&theme=light" alt="Frameworks and Databases"/>
+</picture>
 
 <br/><br/>
 
 <b>🛠️ Developer Tools</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4" alt="Developer Tools"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4&theme=light" alt="Developer Tools"/>
+</picture>
 
 </div>
 
@@ -73,54 +85,44 @@ const akib = {
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=AKIB2005&bg_color=111111&border_color=30363d&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&hide_border=false&include_all_commits=true&show_icons=true"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=AKIB2005&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&include_all_commits=true&show_icons=true"/>
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AKIB2005&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&include_all_commits=true&show_icons=true" alt="GitHub Stats"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AKIB2005&bg_color=111111&border_color=30363d&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&hide_border=false&layout=compact"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AKIB2005&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&layout=compact"/>
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AKIB2005&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&layout=compact" alt="Top Languages"/>
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AKIB2005&background=111111&border=303030&stroke=303030&ring=E5E5E5&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=A3A3A3"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=AKIB2005&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=24292F&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=24292F&sideLabels=24292F&dates=57606A"/>
-  <img src="https://streak-stats.demolab.com/?user=AKIB2005&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=24292F&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=24292F&sideLabels=24292F&dates=57606A" alt="GitHub Streak"/>
-</picture>
-
-</div>
-
----
-
-## 📈 Contribution Activity
+<!--
+  Fallback if you haven't configured the STATS_TOKEN secret for .github/workflows/update-stats.yml yet
+  (or want live-rendered cards instead of scheduled SVGs in assets/stats/):
+  - Stats (dark):  https://github-stats-extended.vercel.app/api?username=AKIB2005&bg_color=111111&border_color=30363d&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&hide_border=false&include_all_commits=true&show_icons=true
+  - Stats (light): https://github-stats-extended.vercel.app/api?username=AKIB2005&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&include_all_commits=true&show_icons=true
+  - Langs (dark):  https://github-stats-extended.vercel.app/api/top-langs/?username=AKIB2005&bg_color=111111&border_color=30363d&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&hide_border=false&layout=compact
+  - Langs (light): https://github-stats-extended.vercel.app/api/top-langs/?username=AKIB2005&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&layout=compact
+-->
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=github_dark&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=A3A3A3&border_color=303030&chart_color=26A641"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=default&bg_color=FFFFFF&title_color=111111&text_color=24292F&icon_color=57606A&border_color=D0D7DE&chart_color=26A641"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=default&bg_color=FFFFFF&title_color=111111&text_color=24292F&icon_color=57606A&border_color=D0D7DE&chart_color=26A641" width="100%" alt="Contribution Activity Graph"/>
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats/stats-light.svg"/>
+    <img height="175" src="assets/stats/stats-light.svg" alt="GitHub Stats"/>
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/top-langs-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats/top-langs-light.svg"/>
+    <img height="175" src="assets/stats/top-langs-light.svg" alt="Top Languages"/>
+  </picture>
+</p>
 
-</div>
-
----
-
-## Contribution Dynamics
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AKIB2005/AKIB2005/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AKIB2005/AKIB2005/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/AKIB2005/AKIB2005/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AKIB2005&background=111111&border=303030&stroke=303030&ring=E5E5E5&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=A3A3A3"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=AKIB2005&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=24292F&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=24292F&sideLabels=24292F&dates=57606A"/>
+    <img height="135" src="https://streak-stats.demolab.com/?user=AKIB2005&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=24292F&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=24292F&sideLabels=24292F&dates=57606A" alt="GitHub Streak"/>
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=github_dark&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=A3A3A3&border_color=303030&chart_color=26A641"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=default&bg_color=FFFFFF&title_color=111111&text_color=24292F&icon_color=57606A&border_color=D0D7DE&chart_color=26A641"/>
+    <img height="135" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKIB2005&theme=default&bg_color=FFFFFF&title_color=111111&text_color=24292F&icon_color=57606A&border_color=D0D7DE&chart_color=26A641" alt="Contribution Activity Graph"/>
+  </picture>
+</p>
 
 </div>
 

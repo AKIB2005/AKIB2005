@@ -1,0 +1,76 @@
+name: Update GitHub Stats Cards
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # every 12 hours
+  workflow_dispatch:          # lets you run it manually
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats-svgs
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Generate GitHub Stats (dark)
+        uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1.3.1
+        with:
+          card: stats
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          options: "username=${{ github.repository_owner }}&bg_color=111111&border_color=30363d&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&hide_border=false&include_all_commits=true&show_icons=true"
+          path: assets/stats/stats-dark.svg
+
+      - name: Generate GitHub Stats (light)
+        uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1.3.1
+        with:
+          card: stats
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          options: "username=${{ github.repository_owner }}&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&include_all_commits=true&show_icons=true"
+          path: assets/stats/stats-light.svg
+
+      - name: Generate Top Languages (dark)
+        uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1.3.1
+        with:
+          card: top-langs
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          options: "username=${{ github.repository_owner }}&bg_color=111111&border_color=30363d&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&hide_border=false&layout=compact"
+          path: assets/stats/top-langs-dark.svg
+
+      - name: Generate Top Languages (light)
+        uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1.3.1
+        with:
+          card: top-langs
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          options: "username=${{ github.repository_owner }}&bg_color=FFFFFF&border_color=D0D7DE&title_color=111111&text_color=24292F&icon_color=57606A&hide_border=false&layout=compact"
+          path: assets/stats/top-langs-light.svg
+
+      - name: Verify generated SVGs
+        run: |
+          for f in assets/stats/stats-dark.svg assets/stats/stats-light.svg assets/stats/top-langs-dark.svg assets/stats/top-langs-light.svg; do
+            test -s "$f"
+            grep -qi "<svg" "$f"
+          done
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats/
+          if git diff --cached --quiet; then
+            echo "No stats SVG changes to commit."
+          else
+            git commit -m "chore(stats): update GitHub stats SVGs"
+            git push
+          fi
